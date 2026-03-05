@@ -1,0 +1,17 @@
+@import './base.css';
+
+#app {
+  width: min(980px, 100%);
+  margin: 0 auto;
+  padding: 1.25rem 1rem 2rem;
+  font-weight: normal;
+}
+
+body {
+  background: radial-gradient(circle at 10% 10%, #e0e7ff 0%, #f8fafc 40%, #ede9fe 100%);
+  transition: background 0.25s ease;
+}
+
+:root[data-theme='dark'] body {
+  background: radial-gradient(circle at 10% 10%, #1e1b4b 0%, #020617 45%, #111827 100%);
+}
